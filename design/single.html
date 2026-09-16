@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FormCaddy 3.1.0 — fris</title>
+<meta name="description" content="Build forms in the block editor. Entries save to your own table and export as CSV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+
+<div class="gutter" aria-hidden="true">
+  <b style="top:1.6rem">*</b>
+  <b style="top:9rem">*</b>
+  <b style="top:16rem">*</b>
+</div>
+
+<div class="shell">
+<div class="wrap">
+
+  <header class="topbar">
+    <a class="back" href="archive.html">&larr; All releases</a>
+    <nav>
+      <a href="#install">Installation</a>
+      <a href="#faq">Questions</a>
+      <a href="#changelog">Changelog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="masthead">
+    <p class="path"><i>wp-content/plugins/</i>formcaddy/formcaddy.php</p>
+    <h1 class="title-xl">FormCaddy</h1>
+    <p class="lede">Build forms in the block editor with blocks you already know. Entries stay in <em>your</em> database.</p>
+
+    <ul class="post-meta">
+      <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span class="sr-label">Released</span>&nbsp;<time datetime="2026-07-28">28 July 2026</time></li>
+      <li><i class="fa-regular fa-user" aria-hidden="true"></i><a href="archive.html">fris</a></li>
+      <li><i class="fa-solid fa-folder-open" aria-hidden="true"></i><a href="category.html">Plugins</a></li>
+      <li><i class="fa-solid fa-tags" aria-hidden="true"></i>
+        <span class="terms">
+          <a href="tag.html">forms</a>
+          <a href="tag.html">block-editor</a>
+          <a href="tag.html">gdpr</a>
+        </span>
+      </li>
+      <li><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="ok">3.1.0</span></li>
+      <li><i class="fa-regular fa-comments" aria-hidden="true"></i><a href="#faq">12 replies</a></li>
+    </ul>
+  </section>
+
+  <div class="cols">
+
+    <div class="doc">
+      <section id="description">
+        <h2><span class="eq">==</span> Description <span class="eq">==</span></h2>
+        <p>FormCaddy adds four blocks — Form, Field, Choice, and Submit — and nothing else. You build a form the same way you build a paragraph: insert a block, type a label, drag it where it goes. There is no separate form builder screen, no drag-and-drop canvas that behaves unlike the rest of the editor.</p>
+        <p>Submissions save to one table, <code>wp_formcaddy_entries</code>, with one row per entry and readable column names. Read it with any client you like, export it as CSV, or query it directly. If you deactivate the plugin, the table stays put.</p>
+        <p>Email delivery uses <code>wp_mail()</code>, so whatever handles mail on your site already handles this. Spam filtering is a timing check and a honeypot field — no third-party service, no visitor data leaving the site.</p>
+      </section>
+
+      <section id="screens">
+        <h2><span class="eq">==</span> Screenshots <span class="eq">==</span></h2>
+        <p>Numbered the way they ship in <code>/assets/</code>. Click any one to see it full width.</p>
+
+        <div class="gallery">
+          <button class="tile" type="button" data-index="1 of 6">
+            <span class="num">01</span>
+            <figure>
+              <div class="frame">
+                <div class="side"><i></i><i></i><i></i><i></i></div>
+                <div class="main"><span class="bar"></span><span class="field"></span><span class="field"></span><span class="fill"></span><span class="go"></span></div>
+              </div>
+              <figcaption>screenshot-1.png — the Form block in the editor</figcaption>
+            </figure>
+          </button>
+
+          <button class="tile" type="button" data-index="2 of 6">
+            <span class="num">02</span>
+            <figure>
+              <div class="frame">
+                <div class="side"><i></i><i></i><i></i></div>
+                <div class="main"><span class="bar"></span><span class="field"></span><span class="field"></span><span class="field"></span><span class="fill"></span></div>
+              </div>
+              <figcaption>screenshot-2.png — entries list with CSV export</figcaption>
+            </figure>
+          </button>
+
+          <button class="tile" type="button" data-index="3 of 6">
+            <span class="num">03</span>
+            <figure>
+              <div class="frame">
+                <div class="side"><i></i><i></i></div>
+                <div class="main"><span class="bar"></span><span class="field"></span><span class="fill"></span><span class="go"></span></div>
+              </div>
+              <figcaption>screenshot-3.png — field settings in the block sidebar</figcaption>
+            </figure>
+          </button>
+
+          <button class="tile" type="button" data-index="4 of 6">
+            <span class="num">04</span>
+            <figure>
+              <div class="frame">
+                <div class="side"><i></i><i></i><i></i><i></i></div>
+                <div class="main"><span class="bar"></span><span class="field"></span><span class="field"></span><span class="fill"></span></div>
+              </div>
+              <figcaption>screenshot-4.png — conditional field rules</figcaption>
+            </figure>
+          </button>
+
+          <button class="tile" type="button" data-index="5 of 6">
+            <span class="num">05</span>
+            <figure>
+              <div class="frame">
+                <div class="side"><i></i><i></i><i></i></div>
+                <div class="main"><span class="bar"></span><span class="field"></span><span class="fill"></span><span class="go"></span></div>
+              </div>
+              <figcaption>screenshot-5.png — the form as a visitor sees it</figcaption>
+            </figure>
+          </button>
+
+          <button class="tile" type="button" data-index="6 of 6">
+            <span class="num">06</span>
+            <figure>
+              <div class="frame">
+                <div class="side"><i></i><i></i></div>
+                <div class="main"><span class="bar"></span><span class="field"></span><span class="field"></span><span class="field"></span><span class="fill"></span></div>
+              </div>
+              <figcaption>screenshot-6.png — notification email template</figcaption>
+            </figure>
+          </button>
+        </div>
+      </section>
+
+      <section id="install">
+        <h2><span class="eq">==</span> Installation <span class="eq">==</span></h2>
+        <ul>
+          <li>Upload the plugin folder to <code>wp-content/plugins/</code>, or install the ZIP from <strong>Plugins &rarr; Add New</strong>.</li>
+          <li>Activate it. The table is created on activation; nothing else changes.</li>
+          <li>Edit any post or page, insert the <strong>Form</strong> block, and add fields inside it.</li>
+          <li>Set the notification address in the Form block's sidebar. Leave it empty to store entries without sending mail.</li>
+        </ul>
+        <p>No settings page. Everything a form needs lives on the block.</p>
+      </section>
+
+      <section id="faq">
+        <h2><span class="eq">==</span> Frequently asked questions <span class="eq">==</span></h2>
+
+        <div class="qa">
+          <h3>Does it work with the classic editor?</h3>
+          <p>No. FormCaddy is blocks only. For classic sites, use a shortcode plugin instead — I don't have one to recommend and I won't sell you a worse fit.</p>
+        </div>
+        <div class="qa">
+          <h3>Where do file uploads go?</h3>
+          <p>Into the media library, marked private, attached to the entry. Direct URLs return a 403 unless the requester can <code>edit_posts</code>.</p>
+        </div>
+        <div class="qa">
+          <h3>Can I move entries to another site?</h3>
+          <p>Export the CSV, or copy the table. Both are documented in <code>readme.txt</code>, and the schema hasn't changed since 2.0.</p>
+        </div>
+        <div class="qa">
+          <h3>What happens when I stop paying?</h3>
+          <p>Nothing. The plugin is GPL and keeps working. You lose access to updates and to me.</p>
+        </div>
+      </section>
+
+      <section id="changelog">
+        <h2><span class="eq">==</span> Changelog <span class="eq">==</span></h2>
+        <div class="log">
+          <div class="rel now reveal">
+            <p class="tag"><s>=</s> 3.1.0 <s>=</s> <time datetime="2026-07-28">28 July 2026</time></p>
+            <ul>
+              <li>Conditional fields: show a field only when another answer matches.</li>
+              <li>CSV export now streams, so large tables no longer hit the memory limit.</li>
+              <li>Tested against WordPress 6.8 and PHP 8.4.</li>
+            </ul>
+          </div>
+          <div class="rel reveal">
+            <p class="tag"><s>=</s> 3.0.2 <s>=</s> <time datetime="2026-05-14">14 May 2026</time></p>
+            <ul>
+              <li>Fixed: the Submit block lost its label when a form was duplicated.</li>
+              <li>Fixed: honeypot field was announced by screen readers.</li>
+            </ul>
+          </div>
+          <div class="rel reveal">
+            <p class="tag"><s>=</s> 3.0.0 <s>=</s> <time datetime="2026-03-02">2 March 2026</time></p>
+            <ul>
+              <li>Rewritten as four blocks. The old shortcode still renders and will keep rendering.</li>
+              <li>Entries screen moved under Tools, out of the top-level admin menu.</li>
+              <li>Dropped PHP 7.4. Minimum is now 8.1.</li>
+            </ul>
+          </div>
+          <div class="rel reveal">
+            <p class="tag"><s>=</s> 2.6.1 <s>=</s> <time datetime="2025-11-19">19 November 2025</time></p>
+            <ul>
+              <li>Security: entry deletion now checks the nonce before the capability, not after.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <aside class="rail">
+      <div class="card">
+        <dl>
+          <dt>Version</dt><dd>3.1.0</dd>
+          <dt>Requires at least</dt><dd>WP 6.4</dd>
+          <dt>Tested up to</dt><dd class="ok">6.8</dd>
+          <dt>Requires PHP</dt><dd>8.1</dd>
+          <dt>Active installs</dt><dd>31,000+</dd>
+          <dt>Last updated</dt><dd>28 Jul 2026</dd>
+          <dt>License</dt><dd>GPL-2.0+</dd>
+        </dl>
+        <a class="cta" href="#install">Download 3.1.0</a>
+        <a class="cta-sub" href="#changelog">Read the changelog first</a>
+      </div>
+    </aside>
+
+  </div>
+
+  <footer class="site-foot">
+    <span>GPL-2.0-or-later &nbsp;·&nbsp; support answered by the person who wrote it</span>
+    <span><a href="contact.html">fris@fris.net</a></span>
+  </footer>
+
+</div>
+</div>
+
+<button class="to-top" type="button"><i>&uarr;</i> Top</button>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot">
+  <div class="lightbox-inner">
+    <div class="lightbox-bar">
+      <button class="lightbox-close" type="button">Close &times;</button>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

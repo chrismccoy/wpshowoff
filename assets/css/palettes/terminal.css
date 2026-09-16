@@ -1,0 +1,16 @@
+/*
+ * Palette: Terminal
+ */
+
+:root {
+	--ink-990: #1c2418;
+	--ink-950: #232d1d;
+	--ink-900: #2f3c27;
+	--ink-850: #36462e;
+	--rule: #495b3f;
+	--tan: #ccab5d;
+	--sage: #71b76c;
+	--paper: #eceeeb;
+	--paper-dim: #aeb7a8;
+	--rule-text: #9ca994;
+}

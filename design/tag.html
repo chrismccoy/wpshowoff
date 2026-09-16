@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tag: block-editor — fris</title>
+<meta name="description" content="Releases tagged block-editor: work that only exists because of the block editor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+
+<div class="gutter" aria-hidden="true">
+  <b style="top:1.6rem">*</b>
+  <b style="top:9rem">*</b>
+  <b style="top:16rem">*</b>
+</div>
+
+<div class="shell">
+<div class="wrap">
+
+  <header class="topbar">
+    <a class="back" href="archive.html">&larr; All releases</a>
+    <nav>
+      <a href="archive.html">Releases</a>
+      <a href="category.html">Categories</a>
+      <a href="tag.html" aria-current="page">Tags</a>
+      <a href="search.html">Search</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="masthead">
+    <p class="masthead-eyebrow"><span class="eq">==</span> Tag <span class="eq">==</span> <span class="count">5 releases</span></p>
+    <h1 class="title-xl">block-editor</h1>
+    <p class="lede">Releases that exist because of the block editor, or had to change when it did.</p>
+  </section>
+
+  <div class="band band-top">
+    <p class="term-note">Tags describe what a release <strong>touches</strong>, not what it is. A security patch to a theme carries both <code>security</code> and <code>themes</code>.</p>
+
+    <ul class="filters">
+      <li><a class="chip" href="tag.html" aria-current="page">block-editor <b>5</b></a></li>
+      <li><a class="chip" href="tag.html">forms <b>9</b></a></li>
+      <li><a class="chip" href="tag.html">security <b>4</b></a></li>
+      <li><a class="chip" href="tag.html">performance <b>7</b></a></li>
+      <li><a class="chip" href="tag.html">accessibility <b>6</b></a></li>
+      <li><a class="chip" href="tag.html">php-8 <b>3</b></a></li>
+      <li><a class="chip" href="tag.html">gdpr <b>2</b></a></li>
+      <li><a class="chip" href="tag.html">breaking <b>1</b></a></li>
+    </ul>
+
+    <div class="list">
+      <a class="entry reveal" href="single.html">
+        <p class="entry-stamp"><span><s>=</s> 3.0.0 <s>=</s></span><time datetime="2026-03-02">2 Mar 2026</time></p>
+        <div class="entry-body">
+          <h2>FormCaddy</h2>
+          <p>Rewritten as four blocks — Form, Field, Choice, Submit. The old shortcode still renders and will keep rendering.</p>
+        </div>
+        <p class="entry-kind">
+          <span><i class="fa-solid fa-tag" aria-hidden="true"></i> breaking</span>
+          <span><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Plugin</span>
+        </p>
+      </a>
+
+      <a class="entry reveal" href="single.html">
+        <p class="entry-stamp"><span><s>=</s> 0.9.4 <s>=</s></span><time datetime="2026-06-30">30 Jun 2026</time></p>
+        <div class="entry-body">
+          <h2>Blockwright <span class="beta">— beta</span></h2>
+          <p>Scaffolded blocks now write their own <code>block.json</code>, so they register the way core expects rather than through a shim.</p>
+        </div>
+        <p class="entry-kind">
+          <span><i class="fa-solid fa-tag" aria-hidden="true"></i> tooling</span>
+          <span><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Plugin</span>
+        </p>
+      </a>
+
+      <a class="entry reveal" href="single.html">
+        <p class="entry-stamp"><span><s>=</s> 2.2.0 <s>=</s></span><time datetime="2026-02-14">14 Feb 2026</time></p>
+        <div class="entry-body">
+          <h2>Atlas Editorial</h2>
+          <p>All ten article layouts became editor patterns. Nothing in the theme renders a layout in PHP any more.</p>
+        </div>
+        <p class="entry-kind">
+          <span><i class="fa-solid fa-tag" aria-hidden="true"></i> patterns</span>
+          <span><i class="fa-solid fa-brush" aria-hidden="true"></i> Theme</span>
+        </p>
+      </a>
+
+      <a class="entry reveal" href="single.html">
+        <p class="entry-stamp"><span><s>=</s> 1.8.0 <s>=</s></span><time datetime="2026-01-27">27 Jan 2026</time></p>
+        <div class="entry-body">
+          <h2>Quarry</h2>
+          <p>Style variations replaced the old customizer panel. Colour and type are set in the editor, where you can see them.</p>
+        </div>
+        <p class="entry-kind">
+          <span><i class="fa-solid fa-tag" aria-hidden="true"></i> theme-json</span>
+          <span><i class="fa-solid fa-brush" aria-hidden="true"></i> Theme</span>
+        </p>
+      </a>
+
+      <a class="entry reveal" href="single.html">
+        <p class="entry-stamp"><span><s>=</s> 1.6.0 <s>=</s></span><time datetime="2025-12-08">8 Dec 2025</time></p>
+        <div class="entry-body">
+          <h2>Revisionist</h2>
+          <p>Restore a single block instead of the whole post. Only possible because block markup is addressable.</p>
+        </div>
+        <p class="entry-kind">
+          <span><i class="fa-solid fa-tag" aria-hidden="true"></i> revisions</span>
+          <span><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Plugin</span>
+        </p>
+      </a>
+    </div>
+
+    <nav class="pager" aria-label="Tag pagination">
+      <span>Page 1 of 1</span>
+      <span class="spacer"></span>
+      <a href="archive.html">All releases &rarr;</a>
+    </nav>
+  </div>
+
+  <footer class="site-foot">
+    <span>GPL-2.0-or-later &nbsp;·&nbsp; tags are mine, not a taxonomy committee's</span>
+    <span><a href="contact.html">fris@fris.net</a></span>
+  </footer>
+
+</div>
+</div>
+
+<button class="to-top" type="button"><i>&uarr;</i> Top</button>
+
+</body>
+</html>

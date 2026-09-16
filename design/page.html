@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support and licensing — fris</title>
+<meta name="description" content="How updates, support, and the GPL work for every fris theme and plugin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+
+<div class="gutter" aria-hidden="true">
+  <b style="top:1.6rem">*</b>
+  <b style="top:9rem">*</b>
+  <b style="top:16rem">*</b>
+</div>
+
+<div class="shell">
+<div class="wrap">
+
+  <header class="topbar">
+    <a class="back" href="index.html">&larr; fris</a>
+    <nav>
+      <a href="archive.html">Releases</a>
+      <a href="page.html" aria-current="page">Support</a>
+      <a href="search.html">Search</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="masthead">
+    <p class="path"><i>fris.net/</i>support/</p>
+    <h1 class="title-xl">Support and licensing</h1>
+    <p class="lede">What you get, what you don't, and what happens to your site if I <em>disappear</em>.</p>
+  </section>
+
+  <div class="cols">
+
+    <div class="doc">
+      <section id="updates">
+        <h2><span class="eq">==</span> Updates <span class="eq">==</span></h2>
+        <p>Updates arrive through the WordPress updater, the same screen you already use for everything else. There is no licence key to paste and no separate update server that can go offline and strand you on an old version.</p>
+        <p>Every product follows semantic versioning, honestly: a patch fixes something, a minor adds something, a major breaks something and says so in the changelog before the list of changes.</p>
+        <p>Minor and patch updates are safe to auto-update. I turn them on for my own sites. Major versions are worth reading first.</p>
+      </section>
+
+      <section id="support">
+        <h2><span class="eq">==</span> What support covers <span class="eq">==</span></h2>
+        <p>Support is email, answered by the person who wrote the code, usually inside two business days. It covers:</p>
+        <ul>
+          <li>Something in a theme or plugin behaves differently than documented.</li>
+          <li>A conflict with core, or with another plugin, that I can reproduce.</li>
+          <li>Questions about how a feature is meant to be used.</li>
+        </ul>
+        <p>It does not cover building your site, writing custom CSS for your design, or debugging code you or another developer wrote. I'll usually point you at the right hook and let you take it from there — and if you'd rather I did the work, ask and I'll quote it.</p>
+        <blockquote>If a bug is real, it gets fixed in the next patch and you get told which version to update to. No support tier changes that.</blockquote>
+      </section>
+
+      <section id="compatibility">
+        <h2><span class="eq">==</span> Compatibility <span class="eq">==</span></h2>
+        <p>Everything is tested against the last three major WordPress releases and both actively supported PHP versions before a tag goes out. The <code>Tested up to</code> header in each product is the real number, not an aspiration.</p>
+        <p>When a WordPress release breaks something, the fix ships as a patch within a week of the release candidate — not after the final version lands and your site is already broken.</p>
+        <h3>Minimum versions</h3>
+        <ul>
+          <li>WordPress 6.4 or newer, because everything relies on block templates.</li>
+          <li>PHP 8.1 or newer. Older versions no longer get security fixes from PHP itself.</li>
+          <li>No requirement on your database beyond what core requires.</li>
+        </ul>
+      </section>
+
+      <section id="licence">
+        <h2><span class="eq">==</span> Licensing <span class="eq">==</span></h2>
+        <p>Everything here is GPL-2.0-or-later. That is not a marketing decision, it's the licence WordPress itself uses, and it means you already have the rights that matter:</p>
+        <ul>
+          <li>Use it on as many sites as you like, yours or a client's.</li>
+          <li>Read, change, and fork the code. Ship your fork if you want to.</li>
+          <li>Keep using the version you have, forever, whether or not you keep paying.</li>
+        </ul>
+        <p>Paying gets you updates, support, and the next version — not permission. If you stop paying, nothing on your site stops working.</p>
+      </section>
+
+      <section id="handover">
+        <h2><span class="eq">==</span> If I stop <span class="eq">==</span></h2>
+        <p>Every product's full source lives in a public repository, and every release is tagged there. If I stop shipping, you or any developer you hire can keep it going without asking anyone.</p>
+        <p>There is no obfuscated code, no compiled asset without its source, and no phone-home. You can read the whole thing in an afternoon, which is the point.</p>
+      </section>
+    </div>
+
+    <aside class="rail">
+      <div class="card">
+        <ul class="card-nav">
+          <li><a href="#updates"><b>*</b> Updates</a></li>
+          <li><a href="#support"><b>*</b> What support covers</a></li>
+          <li><a href="#compatibility"><b>*</b> Compatibility</a></li>
+          <li><a href="#licence"><b>*</b> Licensing</a></li>
+          <li><a href="#handover"><b>*</b> If I stop</a></li>
+        </ul>
+        <a class="cta" href="contact.html">Ask a question</a>
+        <a class="cta-sub" href="archive.html">Or read the changelogs</a>
+      </div>
+    </aside>
+
+  </div>
+
+  <footer class="site-foot">
+    <span>GPL-2.0-or-later &nbsp;·&nbsp; last reviewed 28 July 2026</span>
+    <span><a href="contact.html">fris@fris.net</a></span>
+  </footer>
+
+</div>
+</div>
+
+<button class="to-top" type="button"><i>&uarr;</i> Top</button>
+
+</body>
+</html>

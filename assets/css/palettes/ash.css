@@ -1,0 +1,18 @@
+/*
+ * Palette: Ash & Ember
+ *
+ * Near-neutral cool grey ink with an ember accent. Quiet chrome, warm marks.
+ */
+
+:root {
+	--ink-990: #201d1c;
+	--ink-950: #272423;
+	--ink-900: #35302f;
+	--ink-850: #3d3836;
+	--rule: #58514f;
+	--tan: #da9673;
+	--sage: #b59a69;
+	--paper: #e2e2e1;
+	--paper-dim: #adaaa8;
+	--rule-text: #9f9b99;
+}

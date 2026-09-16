@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — fris</title>
+<meta name="description" content="Email fris about a bug, a question, or custom work. Replies inside two business days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+
+<div class="gutter" aria-hidden="true">
+  <b style="top:1.6rem">*</b>
+  <b style="top:9rem">*</b>
+  <b style="top:16rem">*</b>
+</div>
+
+<div class="shell">
+<div class="wrap">
+
+  <header class="topbar">
+    <a class="back" href="index.html">&larr; fris</a>
+    <nav>
+      <a href="archive.html">Releases</a>
+      <a href="page.html">Support</a>
+      <a href="search.html">Search</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <section class="masthead">
+    <p class="path"><i>fris.net/</i>contact/</p>
+    <h1 class="title-xl">Contact</h1>
+    <p class="lede">One inbox, one person. Tell me which product and which version, and I can usually answer in the <em>first reply</em>.</p>
+
+    <ul class="post-meta">
+      <li><i class="fa-regular fa-clock" aria-hidden="true"></i>Replies inside 2 business days</li>
+      <li><i class="fa-regular fa-envelope" aria-hidden="true"></i><a href="mailto:fris@fris.net">fris@fris.net</a></li>
+      <li><i class="fa-solid fa-code-branch" aria-hidden="true"></i>Bug reports welcome as issues</li>
+    </ul>
+  </section>
+
+  <div class="cols">
+
+    <div class="doc">
+      <section id="write">
+        <h2><span class="eq">==</span> Write to me <span class="eq">==</span></h2>
+
+        <form class="form" action="#" method="post">
+          <div class="field-row">
+            <label for="name">Name <span class="req" aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" required autocomplete="name" placeholder="What should I call you">
+          </div>
+
+          <div class="field-row">
+            <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+            <p class="field-hint">Used to reply, and for nothing else. No list, no newsletter.</p>
+          </div>
+
+          <div class="field-row">
+            <label for="site">Site URL</label>
+            <input id="site" name="site" type="url" placeholder="https://">
+            <p class="field-hint">Helpful for bugs — I can see the theme and version myself.</p>
+          </div>
+
+          <div class="field-row">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option>Bug report</option>
+              <option>Question about a feature</option>
+              <option>Pre-purchase question</option>
+              <option>Custom work</option>
+              <option>Something else</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <label for="product">Product</label>
+            <select id="product" name="product">
+              <option>FormCaddy</option>
+              <option>Blockwright</option>
+              <option>Revisionist</option>
+              <option>Relay Notices</option>
+              <option>Atlas Editorial</option>
+              <option>Quarry</option>
+              <option>Ledger</option>
+              <option>Not about a product</option>
+            </select>
+          </div>
+
+          <div class="field-row">
+            <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" required placeholder="What happened, what you expected, and the version you're on"></textarea>
+          </div>
+
+          <div class="form-foot">
+            <button class="btn" type="submit">Send message</button>
+            <small>No attachments over 5&nbsp;MB — paste a link instead</small>
+          </div>
+        </form>
+      </section>
+
+      <section id="bugs">
+        <h2><span class="eq">==</span> Reporting a bug <span class="eq">==</span></h2>
+        <p>Three things make a bug fixable in one round instead of four: the version you're on, what you expected to happen, and what happened instead. Everything else I can usually work out.</p>
+        <p>If you can reproduce it on a fresh install, say so — that rules out half the possibilities before I start. If you can't, that's useful too.</p>
+        <p>Security issues go straight to <a href="mailto:security@fris.net">security@fris.net</a> and get looked at the same day. Please don't open a public issue for those.</p>
+      </section>
+
+      <section id="work">
+        <h2><span class="eq">==</span> Custom work <span class="eq">==</span></h2>
+        <p>I take on a small amount of build work each quarter, usually block themes and editor tooling for publishers. I quote fixed prices against a written scope, and I don't take retainers.</p>
+        <p>If your project needs a plugin that doesn't exist yet, say what it should do rather than how it should work. That's the part I'm good at.</p>
+      </section>
+    </div>
+
+    <aside class="rail">
+      <div class="card">
+        <dl>
+          <dt>Email</dt><dd>fris@fris.net</dd>
+          <dt>Security</dt><dd>security@fris.net</dd>
+          <dt>Reply time</dt><dd class="ok">2 days</dd>
+          <dt>Hours</dt><dd>Mon–Thu</dd>
+          <dt>Timezone</dt><dd>UTC+1</dd>
+          <dt>Support scope</dt><dd>GPL products</dd>
+        </dl>
+        <a class="cta" href="mailto:fris@fris.net">Email directly</a>
+        <a class="cta-sub" href="page.html">What support covers</a>
+      </div>
+    </aside>
+
+  </div>
+
+  <footer class="site-foot">
+    <span>GPL-2.0-or-later &nbsp;·&nbsp; every message read by a person</span>
+    <span><a href="mailto:fris@fris.net">fris@fris.net</a></span>
+  </footer>
+
+</div>
+</div>
+
+<button class="to-top" type="button"><i>&uarr;</i> Top</button>
+
+</body>
+</html>
